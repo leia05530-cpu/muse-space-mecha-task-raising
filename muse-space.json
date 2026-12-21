@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "机甲任务养成",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "机甲",
+    "每日任务",
+    "角色养成"
+  ],
+  "summary": "机甲驾驶舱里做每日任务，攒点数升好感强装备",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
